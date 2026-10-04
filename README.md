@@ -7,7 +7,7 @@ Public product, privacy, terms, and support pages for ZQ Forge apps.
 | JobPalm | `/jobpalm/` | `/jobpalm/privacy/` | `/jobpalm/support/` |
 | FieldPalm | — | `/fieldpalm/privacy/` | `/fieldpalm/support/` |
 | FolioMorrow | `/foliomorrow/` | `/foliomorrow/privacy/` | `/foliomorrow/support/` |
-| FolioMorrow (fr-CA) | — | `/foliomorrow/fr-CA/privacy/` | `/foliomorrow/fr-CA/support/` |
+| FolioMorrow (fr-CA) | `/foliomorrow/fr-CA/` | `/foliomorrow/fr-CA/privacy/` | `/foliomorrow/fr-CA/support/` |
 | Refind / 拾图 | `/shitu/` | `/shitu/privacy/` | `/shitu/support/` |
 | Sidewink | `/sidewink/` | `/sidewink/privacy/` | `/sidewink/support/` |
 
